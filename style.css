@@ -137,3 +137,5 @@ article.post{font-size:17px;line-height:1.7}article.post h2{font-size:25px}.pts{
 .post-c img{height:auto}
 .cta-band{background:var(--bg);color:var(--ink);border-top:1px solid #e4e4e4}.cta-band h2{color:var(--ink)}
 @media(max-width:700px){.step{display:grid;grid-template-columns:26px 1fr;padding-top:14px;border-top:1px solid #cfcfcf}.step .n{line-height:1.5}.step h3{margin:0 0 4px}.step p{grid-column:2}}
+
+.vlog{max-width:300px;margin:20px auto}.vlog button{background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.6)),url(img/realisation-couverture-zinc-fenetres-volets.webp) center/cover}
