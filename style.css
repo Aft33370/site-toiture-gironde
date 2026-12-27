@@ -134,6 +134,3 @@ article.post{font-size:17px;line-height:1.7}article.post h2{font-size:25px}.pts{
 .post-c{display:grid;grid-template-columns:112px 1fr;gap:14px;align-items:start}.post-c img{aspect-ratio:1}.post-c b{margin-top:0;font-size:16.5px}.posts{gap:18px}.g4{gap:18px}}
 @media(max-width:700px){header.nav .btn{display:none}.mb{border:1px solid #cfcfcf;border-radius:6px;padding:9px 16px}body{padding-bottom:58px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.post-c img{height:auto}
-.cta-band{background:var(--bg);color:var(--ink);border-top:1px solid #e4e4e4}.cta-band h2{color:var(--ink)}
-@media(max-width:700px){.step{display:grid;grid-template-columns:26px 1fr;padding-top:14px;border-top:1px solid #cfcfcf}.step .n{line-height:1.5}.step h3{margin:0 0 4px}.step p{grid-column:2}}
