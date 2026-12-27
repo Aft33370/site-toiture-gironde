@@ -50,7 +50,6 @@ h3{font-size:21px;font-weight:600;margin:6px 0 8px}
 .split{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;align-items:center}
 @media(max-width:860px){.split{grid-template-columns:1fr}}
 header.nav nav a,header.nav .btn{white-space:nowrap}header.nav nav a{margin:0 9px}
-@media(max-width:1120px){header.nav .wrap{height:auto;flex-wrap:wrap;padding-top:10px;gap:8px 16px}header.nav nav{order:3;width:100%;display:flex;overflow-x:auto;padding:4px 0 10px}header.nav nav a{margin:0 20px 0 0;padding:6px 0}}
 ul.check{list-style:none;margin:16px 0}
 ul.check li{padding-left:30px;position:relative;margin:9px 0}
 ul.check li:before{content:'✓';position:absolute;left:0;color:var(--red);font-weight:700}
@@ -81,17 +80,30 @@ article.post p{margin:14px 0}
 article.post .meta{color:var(--grey);font-size:14px}
 .note{background:var(--bg);border-left:5px solid var(--red);padding:18px 22px;margin:22px 0}
 .crumb{font-size:14px;color:#ccc;margin-bottom:14px}.crumb a{color:#fff}
+
+.mt{position:absolute;opacity:0;pointer-events:none}.mb{display:none}
+header.nav nav{display:flex;align-items:center}
+.dd{position:relative;margin:0 9px}.dd>span{font-weight:500;font-size:15px;cursor:pointer;padding:26px 0}.dd>span:after{content:'';display:inline-block;width:6px;height:6px;border:solid var(--dred);border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 0 3px 8px}
+.dd>div{display:none;position:absolute;top:100%;left:-18px;padding-top:14px;min-width:230px}.dd>div a{display:block;background:#fff;margin:0;padding:11px 18px;border-left:3px solid var(--dred)}.dd>div a:hover{background:var(--bg)}
+.dd:hover>div,.dd:focus-within>div{display:block;filter:drop-shadow(0 6px 14px rgba(0,0,0,.14))}
+@media(max-width:1120px){header.nav .wrap{height:auto;min-height:74px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px;gap:0 10px}
+.mb{display:block;order:2;margin-left:auto;font-weight:600;font-size:15px;padding:12px 8px;cursor:pointer}.mt:focus-visible+.mb{outline:2px solid var(--dred)}
+header.nav .btn{order:3;padding:12px 14px;font-size:15px}
+header.nav nav{display:none;order:4;width:100%;padding:8px 0 12px;max-height:70vh;overflow:auto}.mt:checked~nav{display:block}
+header.nav nav a,.dd>div a{display:block;margin:0;padding:9px 0;border:0}.dd{margin:0}.dd>span{display:block;padding:12px 0 4px;color:var(--grey);font-size:13px;cursor:default}.dd>span:after{display:none}
+.dd>div,.dd:hover>div,.dd:focus-within>div{display:block;position:static;padding:0 0 0 14px;filter:none}}
+@media(max-width:380px){header.nav img{height:36px}header.nav .btn{padding:10px;font-size:14px}}
 </style>
 <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "RoofingContractor", "name": "AFT TOITURE", "url": "https://www.couvreur-toiture-gironde.com/", "telephone": "+33556858670", "image": "https://www.couvreur-toiture-gironde.com/img/hero.webp", "logo": "https://www.couvreur-toiture-gironde.com/img/logo.png", "address": {"@type": "PostalAddress", "streetAddress": "7 allées de Chartres", "postalCode": "33000", "addressLocality": "Bordeaux", "addressRegion": "Nouvelle-Aquitaine", "addressCountry": "FR"}, "areaServed": [{"@type": "AdministrativeArea", "name": "Gironde"}, {"@type": "City", "name": "Bordeaux"}, {"@type": "City", "name": "Mérignac"}, {"@type": "City", "name": "Pessac"}, {"@type": "City", "name": "Libourne"}, {"@type": "City", "name": "Saint-Loubès"}, {"@type": "City", "name": "Arcachon"}], "foundingDate": "2020", "sameAs": ["https://www.afttoiture.fr", "https://www.instagram.com/aft_toiture/", "https://www.tiktok.com/@afttoituregironde"], "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Recherche de fuite de toiture"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Bâchage de toiture d'urgence"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Réparation de toiture après tempête"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Réparation de zinguerie"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Réparation de fenêtre de toit"}}], "@id": "https://www.couvreur-toiture-gironde.com/#entreprise"}, {"@context": "https://schema.org", "@type": "WebSite", "name": "AFT TOITURE – Urgence toiture", "url": "https://www.couvreur-toiture-gironde.com/", "inLanguage": "fr"}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "En combien de temps intervenez-vous pour une fuite ?", "acceptedAnswer": {"@type": "Answer", "text": "Nous intervenons sous 24 h sur Bordeaux Métropole et la Gironde pour mettre la toiture hors d'eau (bâchage), puis nous revenons pour la réparation définitive."}}, {"@type": "Question", "name": "Combien coûte un bâchage d'urgence ?", "acceptedAnswer": {"@type": "Answer", "text": "Le prix dépend de la surface, de la hauteur et de l'accès. Nous vous donnons le tarif au téléphone ou sur place avant toute intervention, sans surprise."}}, {"@type": "Question", "name": "Mon assurance prend-elle en charge la fuite ?", "acceptedAnswer": {"@type": "Answer", "text": "Après une tempête, la plupart des contrats habitation couvrent les dégâts. Nous vous remettons les photos, le constat et le devis à transmettre à votre assureur ou à l'expert."}}, {"@type": "Question", "name": "Intervenez-vous pour les syndics et les copropriétés ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Nous intervenons pour des syndics et des gestionnaires à Bordeaux et dans le Libournais, avec compte rendu photo après chaque passage."}}, {"@type": "Question", "name": "Êtes-vous assurés ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, AFT TOITURE est couverte par une garantie décennale et une responsabilité civile professionnelle auprès de QBE Europe."}}]}]</script></head><body>
 <div class="top"><div class="wrap"><span><b>Urgence toiture</b> · intervention sous 24 h sur Bordeaux et la Gironde</span><span>Garantie décennale · Couvreurs depuis 2020</span></div></div>
 <header class="nav"><div class="wrap"><a href="./"><img src="img/logo.png" alt="AFT TOITURE, couvreur zingueur à Bordeaux" width="97" height="44"></a>
-<nav><a href="./">Accueil</a><a href="recherche-fuite-toiture-bordeaux.html">Recherche de fuite</a><a href="bachage-toiture-urgence-bordeaux.html">Bâchage d'urgence</a><a href="reparation-toiture-apres-tempete.html">Après tempête</a><a href="couvreur-urgence-gironde.html">Gironde</a><a href="realisations.html">Réalisations</a><a href="blog/">Conseils</a></nav><a class="btn" href="tel:+33556858670">📞 05 56 85 86 70</a></div></header>
+<input type="checkbox" id="menu" class="mt" aria-label="Ouvrir le menu"><label for="menu" class="mb">Menu</label><nav><div class="dd"><span tabindex="0">Dépannage</span><div><a href="recherche-fuite-toiture-bordeaux.html">Recherche de fuite</a><a href="bachage-toiture-urgence-bordeaux.html">Bâchage d'urgence</a><a href="reparation-toiture-apres-tempete.html">Après une tempête</a></div></div><div class="dd"><span tabindex="0">Secteurs</span><div><a href="couvreur-bordeaux-centre.html">Bordeaux centre</a><a href="couvreur-pessac-merignac.html">Pessac et Mérignac</a><a href="couvreur-bassin-arcachon.html">Bassin d'Arcachon</a><a href="couvreur-libourne.html">Libourne</a><a href="couvreur-medoc.html">Médoc</a><a href="couvreur-urgence-gironde.html">Toute la Gironde</a></div></div><div class="dd"><span tabindex="0">Syndics et pros</span><div><a href="syndics-coproprietes.html">Syndics et copropriétés</a><a href="professionnels.html">Professionnels</a></div></div><a href="realisations.html">Réalisations</a><a href="blog/">Conseils</a><a href="contact.html">Contact</a></nav><a class="btn" href="tel:+33556858670">05 56 85 86 70</a></div></header>
 
 <section class="hero" style="background-image:url(img/hero.webp)"><div class="wrap">
 <span class="kick">Urgence fuite · Bordeaux & Gironde</span>
 <h1>Fuite de toiture à Bordeaux ? <em>On intervient sous 24 h.</em></h1>
 <p class="lead">Recherche de fuite, bâchage d'urgence et réparation de toiture par AFT TOITURE, couvreurs zingueurs à Bordeaux depuis 2020.</p>
-<div class="ctas"><a class="btn" href="tel:+33556858670">📞 Appeler le 05 56 85 86 70</a><a class="btn ghost" href="#urgence">Que faire en attendant ?</a></div>
+<div class="ctas"><a class="btn" href="tel:+33556858670">Appeler le 05 56 85 86 70</a><a class="btn ghost" href="#urgence">Que faire en attendant ?</a></div>
 <div class="trust"><span>Intervention sous 24 h</span><span>Garantie décennale</span><span>Photos et constat pour l'assurance</span><span>Plus de 140 avis Google</span></div>
 </div></section>
 
@@ -114,13 +126,13 @@ article.post .meta{color:var(--grey);font-size:14px}
 <div class="card"><h3>Après une tempête</h3><p>Tuiles envolées, faîtage abîmé : constat, photos pour l'assurance, devis et réparation.</p><a class="more" href="reparation-toiture-apres-tempete.html">En savoir plus →</a></div>
 <div class="card"><h3>Zinguerie</h3><p>Couloirs, chéneaux, gouttières et solins en zinc : réparation ou remplacement sur mesure.</p><a class="more" href="blog/gouttiere-cheneau-bouche-infiltration.html">En savoir plus →</a></div>
 <div class="card"><h3>Fenêtres de toit</h3><p>Fuite autour d'un Velux : reprise des raccords et de l'habillage d'étanchéité.</p><a class="more" href="blog/velux-fuite-ou-condensation.html">En savoir plus →</a></div>
-<div class="card"><h3>Copropriétés et syndics</h3><p>Intervention rapide et compte rendu photo pour les gestionnaires d'immeubles.</p></div>
+<div class="card"><h3>Copropriétés et syndics</h3><p>Intervention rapide et compte rendu photo pour les gestionnaires d'immeubles.</p><a class="more" href="syndics-coproprietes.html">En savoir plus →</a></div>
 </div></div></section>
 
 <section><div class="wrap split">
 <div><p class="lab">Pourquoi AFT TOITURE</p><h2>Des couvreurs, <em>pas un standard téléphonique</em>.</h2>
 <ul class="check"><li>Une équipe de couvreurs zingueurs basée à Bordeaux</li><li>Intervention sous 24 h pour mettre votre toit hors d'eau</li><li>Photos avant / après et compte rendu écrit</li><li>Devis clair, ligne par ligne, avant les travaux</li><li>Garantie décennale et responsabilité civile professionnelle</li><li>Au service de particuliers, de syndics et d'institutions</li></ul>
-<a class="btn" href="tel:+33556858670">📞 05 56 85 86 70</a></div>
+<a class="btn" href="tel:+33556858670">05 56 85 86 70</a></div>
 <img class="photo" src="img/couloir.webp" alt="Couloir en zinc refait à neuf contre un mur en pierre par AFT TOITURE" loading="lazy">
 </div></section>
 
@@ -144,8 +156,8 @@ article.post .meta{color:var(--grey);font-size:14px}
 <footer><div class="wrap"><div class="cols">
 <div><img src="img/logo.png" alt="AFT TOITURE" style="height:44px;background:#fff;padding:4px 8px;margin-bottom:14px"><p>AFT TOITURE, couvreur zingueur à Bordeaux. Urgences toiture, recherche de fuite, bâchage et réparation sur Bordeaux Métropole et toute la Gironde.</p></div>
 <div><h4>Contact</h4><p><a href="tel:+33556858670">05 56 85 86 70</a><br>7 allées de Chartres, 33000 Bordeaux<br><a href="https://www.afttoiture.fr/#devis">Demander un devis</a></p></div>
-<div><h4>Services</h4><p><a href="recherche-fuite-toiture-bordeaux.html">Recherche de fuite</a><br><a href="bachage-toiture-urgence-bordeaux.html">Bâchage d'urgence</a><br><a href="reparation-toiture-apres-tempete.html">Réparation après tempête</a><br><a href="couvreur-urgence-gironde.html">Urgence toiture en Gironde</a><br><a href="realisations.html">Nos réalisations</a><br><a href="https://www.afttoiture.fr">Rénovation de toiture</a></p></div>
-<div><h4>À lire</h4><p><a href="blog/tempete-gironde-toiture-assurance.html">Tempête en Gironde : toiture abîmée, que faire avec l'assurance ?</a><br><a href="blog/fuite-cheminee-solin-toiture.html">Fuite autour de la cheminée : reconnaître un solin abîmé</a><br><a href="blog/velux-fuite-ou-condensation.html">Eau autour du Velux : fuite ou condensation ?</a><br><a href="blog/gouttiere-cheneau-bouche-infiltration.html">Gouttière ou chéneau bouché : éviter l'infiltration cet hiver</a></p></div>
+<div><h4>Services</h4><p><a href="recherche-fuite-toiture-bordeaux.html">Recherche de fuite</a><br><a href="bachage-toiture-urgence-bordeaux.html">Bâchage d'urgence</a><br><a href="reparation-toiture-apres-tempete.html">Réparation après tempête</a><br><a href="syndics-coproprietes.html">Syndics et copropriétés</a><br><a href="professionnels.html">Professionnels</a><br><a href="realisations.html">Réalisations</a><br><a href="blog/">Conseils</a><br><a href="contact.html">Contact</a><br><a href="https://www.afttoiture.fr">Rénovation de toiture</a></p></div>
+<div><h4>Secteurs</h4><p><a href="couvreur-bordeaux-centre.html">Bordeaux centre</a><br><a href="couvreur-pessac-merignac.html">Pessac et Mérignac</a><br><a href="couvreur-bassin-arcachon.html">Bassin d'Arcachon</a><br><a href="couvreur-libourne.html">Libourne</a><br><a href="couvreur-medoc.html">Médoc</a><br><a href="couvreur-urgence-gironde.html">Toute la Gironde</a></p></div>
 </div><div class="legal">© 2026 AFT TOITURE · SASU au capital de 500 € · SIRET 940 284 185 00037 · RCS Bordeaux · Assurance décennale QBE Europe · <a href="mentions-legales.html">Mentions légales</a></div></div></footer>
-<div class="callbar"><a href="tel:+33556858670">📞 Appeler</a><a href="https://www.afttoiture.fr/#devis">Devis gratuit</a></div>
+<div class="callbar"><a href="tel:+33556858670">Appeler</a><a href="https://www.afttoiture.fr/#devis">Devis gratuit</a></div>
 </body></html>
